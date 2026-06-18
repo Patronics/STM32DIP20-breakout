@@ -29,4 +29,4 @@ The pin layout is a [one-to-one match](docs/pinoutDiagram.png) to the original U
 
 ### Schematic:
 
-![Schematic](docs/STM32DIPSchematic.svg)
+<img src="docs/STM32DIPSchematic.svg" width=80%>
