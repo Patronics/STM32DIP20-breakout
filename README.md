@@ -24,9 +24,9 @@ This board is designed to be compatible with the STM32L011F3U6, STM32L011F4U6, S
 With some modifications (largely just removed passives and adjusted pinout on the support board) due to the different pinout, it should also be compatible with the STM8S003F3U 8 bit chips
 
 ### Pinout:
-
-!(pinout diagram comparing to the chip's default pinout)[docs/pinoutDiagram.png] !(pinout diagram with i2c and spi peripherals labled)[docs/pinoutDiagram2.png]
+The pin layout is a [one-to-one match](docs/pinoutDiagram.png) to the original UFQFPN20 layout, aside from the addition of the SWD pins.
+<img src="docs/pinoutDiagram2.png" width=80%>
 
 ### Schematic:
 
-!(Schematic)[docs/STM32DIPSchematic.pdf]
+![Schematic](docs/STM32DIPSchematic.svg)
