@@ -4,6 +4,9 @@
 	(generator_version "10.0")
 	(uuid "655f26d7-33a6-4cce-97ad-a35d60b3bf9f")
 	(paper "A4")
+	(title_block
+		(rev "1.0")
+	)
 	(lib_symbols
 		(symbol "Connector:Conn_01x03_Pin"
 			(pin_names
@@ -3541,7 +3544,7 @@
 				)
 				(uuid "14e64db3-9a1c-43d9-91f1-85daa90719d6")
 			)
-			(table_cell "STM32L011F3U6"
+			(table_cell "STM32L011F3Ux"
 				(exclude_from_sim no)
 				(at 64.77 130.81 0)
 				(size 22.86 2.54)
@@ -3626,7 +3629,7 @@
 				)
 				(uuid "7237c186-642a-48d7-807c-b2ceb2b7bfc8")
 			)
-			(table_cell "STM32L011F4U3"
+			(table_cell "STM32L011F4Ux"
 				(exclude_from_sim no)
 				(at 64.77 133.35 0)
 				(size 22.86 2.54)
@@ -3711,7 +3714,7 @@
 				)
 				(uuid "2e550b48-aa3f-4838-9454-b1babdf958c5")
 			)
-			(table_cell "STM32C011F6U3"
+			(table_cell "STM32C011F6Ux"
 				(exclude_from_sim no)
 				(at 64.77 135.89 0)
 				(size 22.86 2.54)
@@ -3796,7 +3799,7 @@
 				)
 				(uuid "78fa6f2d-8a35-4879-80da-ca11317979d4")
 			)
-			(table_cell "STM32C011F4U6"
+			(table_cell "STM32C011F4Ux"
 				(exclude_from_sim no)
 				(at 64.77 138.43 0)
 				(size 22.86 2.54)
